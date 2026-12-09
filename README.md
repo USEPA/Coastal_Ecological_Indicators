@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 ## Coastal Ecological Indicators
 
 This repository holds the data and code for projects related to US EPA's Office of Research and Development's effort to integrate coastal ecological condition data from multiple sources for use in assessment at unmonitored locations at multiple spatial scales (e.g., national, regional, and state). As work progresses, we will periodically update this space with new results and models. The projects contained are as follows:
